@@ -269,3 +269,9 @@ https://github.com/timbo999-hub/Install-and-Play-Official
 
 Please use the official project sources for releases,
 documentation and installation guidance.
+
+## Official Installation & Setup Tutorial
+
+Full step-by-step installation guide for PS5 Linux and Linux PC, including required desktop folders, firmware preparation and configuration.
+
+[Watch the official Install & Play tutorial](https://youtu.be/Y2fsRtnMiJA)
