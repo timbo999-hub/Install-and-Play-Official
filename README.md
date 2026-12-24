@@ -275,3 +275,31 @@ documentation and installation guidance.
 Full step-by-step installation guide for PS5 Linux and Linux PC, including required desktop folders, firmware preparation and configuration.
 
 [Watch the official Install & Play tutorial](https://youtu.be/Y2fsRtnMiJA)
+
+## Desktop Folder Preparation
+
+Before running Install & Play Setup, prepare the
+following folders on your Linux desktop using
+these exact names:
+
+- `BIOS & Firmware`
+- `Videos Muted`
+- `Videos With Sound`
+- `PS3 Keys`
+
+Organise your BIOS and firmware files into the
+appropriate console-specific subfolders, as
+demonstrated in the official installation tutorial.
+
+Supply the files required for the systems and
+optional features you intend to use.
+
+Install & Play does not distribute proprietary
+BIOS, firmware, disc decryption keys or original
+console startup videos.
+
+A 1TB SSD is recommended. Extract the complete
+Install & Play package to its intended permanent
+storage location before running Setup.
+
+[Watch the full installation tutorial](https://youtu.be/Y2fsRtnMiJA)
